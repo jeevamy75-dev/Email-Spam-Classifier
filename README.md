@@ -39,3 +39,7 @@ python Spam_classifier.py
 
 ## Objective
 To classify spam messages using Machine Learning and Natural Language Processing.
+
+## Project Screenshot
+
+![Email Spam Classifier](screenshots/email-spam-demo.png)
